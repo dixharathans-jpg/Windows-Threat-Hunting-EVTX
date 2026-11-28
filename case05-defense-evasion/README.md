@@ -77,9 +77,9 @@ Integrity – the log records were destroyed, so the history of the computer can
 
 
 
-\## Screenshots
+## Screenshots
 
-!\[file search](case05-file-search.png)
+<img src="case05-file-search.png" alt="file search" width="800">
 
-!\[raw event](case05-raw-event.png)
+<img src="case05-raw-event.png" alt="raw event" width="800">
 
